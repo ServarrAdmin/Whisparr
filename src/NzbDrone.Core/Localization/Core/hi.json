@@ -1225,5 +1225,11 @@
     "UnmonitorDeletedMoviesHelpText": "डिस्क से हटाई गई फ़िल्में स्वचालित रूप से {appName} में अनियंत्रित हैं",
     "ShowCinemaRelease": "सिनेमा रिलीज की तारीख दिखाएँ",
     "ExclusionTitle": "शीर्षक",
-    "RestartWhisparr": "फिर से शुरू करें"
+    "RestartWhisparr": "फिर से शुरू करें",
+    "AutoTaggingRequiredHelpText": "लागू करने के लिए कस्टम प्रारूप के लिए इस {0} की स्थिति का मिलान होना चाहिए। अन्यथा एक {१} मैच पर्याप्त है।",
+    "CountIndexersSelected": "{0} मूवी (s) चयनित",
+    "EditSelectedImportLists": "चयनित मूवी फ़ाइलें हटाएं",
+    "MovieMatchType": "मास मूवी सर्च",
+    "MassSearchCancelWarning": "यह एक बार रद्द नहीं किया जा सकता है जब तक कि रेडर को फिर से शुरू किए बिना।",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "एकाधिक रूट फ़ोल्डर गायब हैं: {0}"
 }

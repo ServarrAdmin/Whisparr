@@ -41,5 +41,16 @@
     "UnableToAddANewCustomFormatPleaseTryAgain": "添加",
     "UnableToAddANewListExclusionPleaseTryAgain": "添加",
     "AddANewPath": "Add a new path",
-    "AddConnection": "Add Connection"
+    "AddConnection": "Add Connection",
+    "AddAutoTag": "添加",
+    "AddConditionImplementation": "china",
+    "Connection": "Add Connection",
+    "Connections": "Add Connection",
+    "EditConditionImplementation": "china",
+    "AddConnectionImplementation": "china",
+    "AddDownloadClientImplementation": "china",
+    "AddImportListImplementation": "china",
+    "AddIndexerImplementation": "china",
+    "EditAutoTag": "添加",
+    "EditConnectionImplementation": "china"
 }

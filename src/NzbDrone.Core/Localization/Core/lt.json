@@ -1,1 +1,13 @@
-{}
+{
+    "Actions": "Veiksmai",
+    "Add": "Pridėti",
+    "AddConnection": "Pridėti jungtį",
+    "AddConnectionImplementation": "Pridėti jungtį - {implementationName}",
+    "About": "Apie",
+    "Activity": "Veikla",
+    "Active": "Aktyvus",
+    "Discord": "Discord",
+    "Docker": "Docker",
+    "Port": "Prievadas",
+    "ApiKey": "API raktas"
+}

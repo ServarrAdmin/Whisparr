@@ -1260,5 +1260,9 @@
     "UnmonitorDeletedMoviesHelpText": "Film, der er slettet fra disken, overvåges automatisk i {appName}",
     "EditSelectedMovies": "Slet valgte filmfiler",
     "LanguagesLoadError": "Kan ikke indlæse tags",
-    "ShowCinemaRelease": "Vis biografens udgivelsesdato"
+    "ShowCinemaRelease": "Vis biografens udgivelsesdato",
+    "CountImportListsSelected": "{count} film er valgt",
+    "EditSelectedImportLists": "Slet valgte filmfiler",
+    "MovieMatchType": "Massefilmsøgning",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "Der mangler flere rodmapper: {0}"
 }

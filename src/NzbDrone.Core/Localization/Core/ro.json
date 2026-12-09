@@ -1320,5 +1320,10 @@
     "ReleaseHash": "Date de lansare",
     "MovieDownloaded": "Film Descărcat",
     "TomorrowAt": "Mâine la {time}",
-    "FormatRuntimeHours": "{hours}h"
+    "FormatRuntimeHours": "{hours}h",
+    "AutoTaggingRequiredHelpText": "Această condiție {0} trebuie să se potrivească pentru aplicarea formatului personalizat. În caz contrar, o singură potrivire {1} este suficientă.",
+    "EditSelectedImportLists": "Ștergeți fișierele film selectate",
+    "MovieMatchType": "Caută filme în masa",
+    "NotificationsTraktSettingsAuthUser": "Nume utilizator autentificare",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "Lipsesc multiple foldere rădăcină: {0}"
 }

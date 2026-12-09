@@ -1230,5 +1230,10 @@
     "TableColumnsHelpText": "Veldu hvaða dálkar eru sýnilegir og í hvaða röð þeir birtast",
     "UnmonitorDeletedMovies": "Unmonitor eytt kvikmyndum",
     "UnmonitorDeletedMoviesHelpText": "Kvikmyndir sem eytt er af disknum eru sjálfkrafa eftirlitslausar í {appName}",
-    "ShowCinemaRelease": "Sýna útgáfudag kvikmyndahússins"
+    "ShowCinemaRelease": "Sýna útgáfudag kvikmyndahússins",
+    "AutoTaggingRequiredHelpText": "Þetta {0} skilyrði verður að passa til að sérsniðna sniðið gildi. Annars nægir einn {1} samsvörun.",
+    "CountIndexersSelected": "{0} Kvikmynd (ir) valdar",
+    "EditSelectedImportLists": "Eyða völdum kvikmyndaskrám",
+    "MovieMatchType": "Fjöldamyndaleit",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "Margar rótarmöppur vantar: {0}"
 }
