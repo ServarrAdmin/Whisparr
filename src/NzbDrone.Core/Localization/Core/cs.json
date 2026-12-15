@@ -1704,5 +1704,11 @@
     "DownloadClientQbittorrentValidationCategoryRecommendedDetail": "{appName} se nepokusí importovat dokončená stahování bez kategorie.",
     "DownloadClientQbittorrentValidationCategoryUnsupportedDetail": "qBittorrent do verze 3.3.0 nepodporoval kategorie. Prosím aktualizujte ho, nebo to zkuste znova s prázdnou kategorií.",
     "DownloadClientQbittorrentValidationQueueingNotEnabled": "Fronta není povolená",
-    "UnknownDownloadState": "Neznámý stav stahování: {state}"
+    "UnknownDownloadState": "Neznámý stav stahování: {state}",
+    "MovieDownloadFailedTooltip": "Stahování ignorováno",
+    "NotificationsTraktSettingsAuthUser": "Uživatelské jméno ověření",
+    "TorrentBlackholeSaveMagnetFilesReadOnly": "Pouze přetočit",
+    "DownloadFailedMovieTooltip": "Stahování ignorováno",
+    "Keywords": "Klíčová slova",
+    "GrabbedAt": "Zachzceno {date}"
 }

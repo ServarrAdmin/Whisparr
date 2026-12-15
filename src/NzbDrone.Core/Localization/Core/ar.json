@@ -1230,5 +1230,10 @@
     "TableColumns": "الأعمدة",
     "TableColumnsHelpText": "اختر الأعمدة المرئية والترتيب الذي تظهر به",
     "UnmonitorDeletedMovies": "غير مراقب الأفلام المحذوفة",
-    "UnmonitorDeletedMoviesHelpText": "الأفلام المحذوفة من القرص لا يتم مراقبتها تلقائيًا في {appName}"
+    "UnmonitorDeletedMoviesHelpText": "الأفلام المحذوفة من القرص لا يتم مراقبتها تلقائيًا في {appName}",
+    "AutoTaggingRequiredHelpText": "يجب أن يتطابق شرط {0} هذا مع التنسيق المخصص المراد تطبيقه. وبخلاف ذلك ، تكون مطابقة {1} واحدة كافية.",
+    "CountIndexersSelected": "تم تحديد {0} فيلم (أفلام)",
+    "EditSelectedImportLists": "حذف ملفات الأفلام المحددة",
+    "MovieMatchType": "البحث الشامل عن الأفلام",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "عدة مجلدات جذر مفقودة: {0}"
 }

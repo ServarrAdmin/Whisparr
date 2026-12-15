@@ -1270,5 +1270,10 @@
     "NotificationsPushcutSettingsNotificationName": "Chứng chỉ",
     "UpdaterLogFiles": "Tệp nhật ký của trình cập nhật",
     "AddANewPath": "Thên đường dẫn mới",
-    "Any": "bất kỳ"
+    "Any": "bất kỳ",
+    "AutoTaggingRequiredHelpText": "Điều kiện {0} này phải phù hợp để áp dụng định dạng tùy chỉnh. Nếu không, một kết hợp {1} duy nhất là đủ.",
+    "CountIndexersSelected": "{0} Phim đã chọn",
+    "EditSelectedImportLists": "Xóa các tệp phim đã chọn",
+    "MovieMatchType": "Tìm kiếm phim hàng loạt",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "Nhiều thư mục gốc bị thiếu: {0}"
 }

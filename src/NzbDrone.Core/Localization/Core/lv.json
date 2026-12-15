@@ -70,5 +70,9 @@
     "Certification": "Paziņojumi",
     "Connect": "Pievienot Savienojumu",
     "CustomFormatJson": "Pievienot Pielāgotu Formātu",
-    "CustomFormatScore": "Pievienot Pielāgotu Formātu"
+    "CustomFormatScore": "Pievienot Pielāgotu Formātu",
+    "MinimumCustomFormatScoreIncrement": "Pievienot Pielāgotu Formātu",
+    "AddQualityProfile": "Pievienot Aizkaves Profilu",
+    "QualityProfiles": "Pievienot Aizkaves Profilu",
+    "ShowQualityProfile": "Pievienot Aizkaves Profilu"
 }

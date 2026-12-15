@@ -1229,5 +1229,10 @@
     "ReleaseHash": "วันที่วางจำหน่าย",
     "ImportListMultipleMissingRoots": "ไม่มีโฟลเดอร์รากหลายโฟลเดอร์: {0}",
     "ResetDefinitions": "คำจำกัดความคุณภาพ",
-    "UnableToLoadCollections": "ไม่สามารถโหลดข้อ จำกัด"
+    "UnableToLoadCollections": "ไม่สามารถโหลดข้อ จำกัด",
+    "AutoTaggingRequiredHelpText": "เงื่อนไข {0} นี้ต้องตรงกับรูปแบบที่กำหนดเองจึงจะใช้ได้ มิฉะนั้นการจับคู่ {1} รายการเดียวก็เพียงพอแล้ว",
+    "CountIndexersSelected": "{0} ภาพยนตร์ที่เลือก",
+    "EditSelectedImportLists": "ลบไฟล์ภาพยนตร์ที่เลือก",
+    "MovieMatchType": "ค้นหาภาพยนตร์จำนวนมาก",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "ไม่มีโฟลเดอร์รากหลายโฟลเดอร์: {0}"
 }

@@ -287,5 +287,6 @@
     "ToggleMonitoredToUnmonitoredMovies": "Dimonitor, klik untuk berhenti monitor",
     "ToggleMonitoredToUnmonitoredScenes": "Dimonitor, klik untuk berhenti monitor",
     "ToggleUnmonitoredToMonitored": "Tidak dimonitor, klik untuk monitor",
-    "ToggleUnmonitoredToMonitoredScenes": "Tidak dimonitor, klik untuk monitor"
+    "ToggleUnmonitoredToMonitoredScenes": "Tidak dimonitor, klik untuk monitor",
+    "CountCollectionsSelected": "{count} serial dipilih"
 }

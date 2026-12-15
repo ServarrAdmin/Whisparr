@@ -1221,5 +1221,10 @@
     "TableColumnsHelpText": "表示する列と表示する順序を選択します",
     "UnmonitorDeletedMovies": "削除された映画の監視を解除する",
     "UnmonitorDeletedMoviesHelpText": "ディスクから削除された映画は、{appName}では自動的に監視されません。",
-    "UseSsl": "SSLを使用する"
+    "UseSsl": "SSLを使用する",
+    "AutoTaggingRequiredHelpText": "カスタム形式を適用するには、この{0}条件が一致する必要があります。それ以外の場合は、単一の{1}一致で十分です。",
+    "CountIndexersSelected": "{0}選択された映画",
+    "EditSelectedImportLists": "選択したムービーファイルを削除する",
+    "MovieMatchType": "マスムービー検索",
+    "MovieCollectionRootFolderMissingRootHealthCheckMessage": "複数のルートフォルダがありません：{0}"
 }
